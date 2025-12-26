@@ -1,0 +1,5 @@
+numpy
+matplotlib
+mnist1d
+scikit-learn
+torch
